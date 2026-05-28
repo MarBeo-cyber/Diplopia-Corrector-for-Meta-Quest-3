@@ -1,0 +1,32 @@
+{
+  "name": "com.dilopiacorrector.quest3",
+  "version": "1.0.0",
+  "displayName": "DilopiaCorrector for Meta Quest 3",
+  "description": "Real-time AR correction of binocular and monocular diplopia using Meta Quest 3 passthrough.",
+  "unity": "2023.2",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://github.com/YOUR_USERNAME/diplopia-corrector-quest3",
+  "changelogUrl": "https://github.com/YOUR_USERNAME/diplopia-corrector-quest3/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/YOUR_USERNAME/diplopia-corrector-quest3/blob/main/LICENSE",
+  "dependencies": {
+    "com.unity.xr.management": "4.4.0",
+    "com.unity.xr.oculus": "4.1.2",
+    "com.unity.render-pipelines.universal": "16.0.3",
+    "com.unity.textmeshpro": "3.0.9",
+    "com.unity.inputsystem": "1.7.0"
+  },
+  "keywords": [
+    "XR",
+    "AR",
+    "diplopia",
+    "vision",
+    "accessibility",
+    "Meta Quest 3",
+    "passthrough",
+    "medical"
+  ],
+  "author": {
+    "name": "DilopiaCorrector Contributors",
+    "url": "https://github.com/YOUR_USERNAME/diplopia-corrector-quest3"
+  }
+}
