@@ -13,7 +13,7 @@
 
 Diplopia (double vision) affects millions of people worldwide due to strabismus, cranial nerve palsies, traumatic brain injuries, multiple sclerosis, and other conditions. Conventional treatment relies on prism lenses, patching, or surgery.
 
-**DilopiaCorrector** is an open-source XR application that uses Meta Quest 3's full-colour passthrough to apply real-time per-eye image correction — effectively doing in software what prism lenses do in optics, with the added benefit of:
+**DiplopiaCorrector** is an open-source XR application that uses Meta Quest 3's full-colour passthrough to apply real-time per-eye image correction — effectively doing in software what prism lenses do in optics, with the added benefit of:
 
 - 🎛️ **Precise digital adjustment** — sub-degree offset control, impossible with physical prisms
 - 🔄 **Adaptive rehabilitation mode** — progressively reduces correction to train the visual system
